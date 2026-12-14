@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teju's Kitchen | Nigerian Restaurant in Ijebu Ode</title>
+  <meta name="description" content="Teju's Kitchen serves jollof rice, pounded yam and egusi, amala, suya and more at Ota Ogunfowora, Ijebu Ode, Ogun State.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" aria-hidden="true">
+    <div class="pot">
+      <span class="puff"></span><span class="puff"></span><span class="puff"></span>
+      <div class="pot-lid"></div>
+      <div class="pot-body"></div>
+    </div>
+    <div class="loader-name">Teju's Kitchen</div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a href="#home" class="logo"><span class="logo-mark">T</span>Teju's Kitchen</a>
+      <input type="checkbox" id="nav-toggle" aria-label="Open menu">
+      <label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
+      <div class="menu-links">
+        <a href="#about">Our story</a>
+        <a href="#menu">Menu</a>
+        <a href="#special">Sunday pot</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Guests</a>
+        <a href="#visit" class="btn small">Book a table</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="open-pill"><span class="dot"></span> Open today in Ijebu Ode</p>
+          <h1>Real Nigerian food, cooked slow and served hot.</h1>
+          <p class="lead">Party jollof, pounded yam with egusi, amala, suya and more. Made the way it is made at home, at Ota Ogunfowora.</p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn">See the menu</a>
+            <a href="#visit" class="btn ghost">Find us</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="big-plate">
+            <div class="rim"></div>
+            <div class="slot hero-frame" data-file="hero.jpg" role="img" aria-label="A plate of party jollof rice with fried chicken"><img src="/images/hero.jpeg" alt=""></div>
+            <span class="steam s1"></span><span class="steam s2"></span><span class="steam s3"></span>
+            <span class="pepper p1"></span><span class="pepper p2"></span><span class="pepper p3"></span>
+          </div>
+          <svg class="badge" viewBox="0 0 140 140" role="img" aria-label="Ijebu Ode, Ota Ogunfowora">
+            <defs><path id="ring" d="M70,70 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
+            <circle cx="70" cy="70" r="68"/>
+            <text><textPath href="#ring">IJEBU ODE • OTA OGUNFOWORA • </textPath></text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Party Jollof</span><span>Pounded Yam &amp; Egusi</span><span>Amala &amp; Ewedu</span><span>Ofada &amp; Ayamase</span><span>Suya</span><span>Moi Moi</span><span>Efo Riro</span><span>Pepper Soup</span><span>Puff-Puff</span><span>Zobo</span>
+        <span>Party Jollof</span><span>Pounded Yam &amp; Egusi</span><span>Amala &amp; Ewedu</span><span>Ofada &amp; Ayamase</span><span>Suya</span><span>Moi Moi</span><span>Efo Riro</span><span>Pepper Soup</span><span>Puff-Puff</span><span>Zobo</span>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="wrap">
+        <div>
+          <h2>One pot, a lot of pepper, and people who love to eat.</h2>
+          <div class="text">
+            <p>Teju's Kitchen is a neighbourhood restaurant in Ijebu Ode. We cook the dishes you grew up on: smoky party jollof, thick egusi, soft amala and suya fresh off the fire.</p>
+            <p>Our stews start from fresh tomatoes, tatashe and scotch bonnet, blended each morning. Come hungry, come with family, and leave with a full belly.</p>
+          </div>
+          <a href="#menu" class="btn" style="margin-top:2rem">Order from the menu</a>
+        </div>
+        <div class="stack">
+          <div class="tile t1"><h3>Fresh every morning</h3><p>Peppers and tomatoes blended before we open.</p></div>
+          <div class="tile t2"><h3>Pepper your way</h3><p>Mild, medium or hot. Just tell us.</p></div>
+          <div class="tile t3"><h3>Made for sharing</h3><p>Big plates for the table, small plates for one.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section menu" id="menu">
+      <div class="wrap">
+        <div class="menu-top">
+          <h2>What we are cooking today</h2>
+          <p class="sub">Prices are in naira. Every plate comes with a cold drink of water on the house.</p>
+        </div>
+
+        <input type="radio" name="menu-tab" id="t-rice" class="tab-radio" checked>
+        <input type="radio" name="menu-tab" id="t-soup" class="tab-radio">
+        <input type="radio" name="menu-tab" id="t-street" class="tab-radio">
+        <input type="radio" name="menu-tab" id="t-drink" class="tab-radio">
+
+        <div class="tabs" role="tablist" aria-label="Menu categories">
+          <label for="t-rice">Rice dishes</label>
+          <label for="t-soup">Soups &amp; swallow</label>
+          <label for="t-street">Street food</label>
+          <label for="t-drink">Drinks</label>
+        </div>
+
+        <div class="panels">
+          <ul class="panel p-rice">
+            <li><div class="slot frame" data-file="jollof.jpg"><img src="/images/jollof.jpeg" alt=""></div><div class="dish-info"><h3>Party Jollof &amp; Chicken</h3><p>Smoky jollof rice, fried chicken and sweet dodo.</p></div><span class="price">₦4,500</span></li>
+            <li><div class="slot frame" data-file="fried-rice.jpg"><img src="/images/fried rice.jpeg" alt=""></div><div class="dish-info"><h3>Fried Rice &amp; Turkey</h3><p>Rice cooked with carrots, peas and green beans.</p></div><span class="price">₦5,000</span></li>
+            <li><div class="slot frame" data-file="ofada.jpg"><img src="/images/ofada.jpeg" alt=""></div><div class="dish-info"><h3>Ofada Rice &amp; Ayamase</h3><p>Local rice with green pepper stew, served in leaves.</p></div><span class="price">₦4,000</span></li>
+            <li><div class="slot frame" data-file="rice-and-stew.jpg"><img src="/images/rice and stew.jpeg" alt=""></div><div class="dish-info"><h3>White Rice &amp; Stew</h3><p>Plain rice, rich tomato stew and fried plantain.</p></div><span class="price">₦3,500</span></li>
+          </ul>
+
+          <ul class="panel p-soup">
+            <li><div class="slot frame" data-file="egusi.jpg"><img src="/Egunsi_Soup.jpg" alt=""></div><div class="dish-info"><h3>Pounded Yam &amp; Egusi</h3><p>Melon seed soup with goat meat, stockfish and ugwu.</p></div><span class="price">₦4,800</span></li>
+            <li><div class="slot frame" data-file="amala.jpg"><img src="/images/amala.jpeg" alt=""></div><div class="dish-info"><h3>Amala, Ewedu &amp; Gbegiri</h3><p>Soft amala with ewedu, bean soup and stew.</p></div><span class="price">₦3,800</span></li>
+            <li><div class="slot frame" data-file="efo-riro.jpg"><img src="/images/efo riro.jpeg" alt=""></div><div class="dish-info"><h3>Efo Riro</h3><p>Spinach stew with assorted meat. Choose your swallow.</p></div><span class="price">₦4,200</span></li>
+            <li><div class="slot frame" data-file="pepper-soup.jpg"><img src="/images/pepper soup.jpeg" alt=""></div><div class="dish-info"><h3>Catfish Pepper Soup</h3><p>Hot, clear and full of ginger, uziza and utazi.</p></div><span class="price">₦5,500</span></li>
+          </ul>
+
+          <ul class="panel p-street">
+            <li><div class="slot frame" data-file="suya.jpg"><img src="/images/suya.jpeg" alt=""></div><div class="dish-info"><h3>Beef Suya</h3><p>Grilled with yaji, onions and fresh tomatoes.</p></div><span class="price">₦3,000</span></li>
+            <li><div class="slot frame" data-file="moi-moi.jpg"><img src="/images/moi moi.jpg" alt=""></div><div class="dish-info"><h3>Moi Moi</h3><p>Steamed bean pudding with egg and fish.</p></div><span class="price">₦1,500</span></li>
+            <li><div class="slot frame" data-file="akara.jpg"><img src="/images/Akaras-4.jpg" alt=""></div><div class="dish-info"><h3>Akara &amp; Pap</h3><p>Crispy bean cakes with warm ogi.</p></div><span class="price">₦1,200</span></li>
+            <li><div class="slot frame" data-file="boli.jpg"><img src="/images/boli.jpg" alt=""></div><div class="dish-info"><h3>Boli &amp; Fish</h3><p>Roasted plantain with pepper sauce and grilled fish.</p></div><span class="price">₦2,800</span></li>
+          </ul>
+
+          <ul class="panel p-drink">
+            <li><div class="slot frame" data-file="zobo.jpg"><img src="/images/zobo.jpeg" alt=""></div><div class="dish-info"><h3>Zobo</h3><p>Hibiscus drink with ginger, cloves and pineapple.</p></div><span class="price">₦800</span></li>
+            <li><div class="slot frame" data-file="chapman.jpg"><img src="/images/kunu.jpeg" alt=""></div><div class="dish-info"><h3>Chapman</h3><p>Fruity, fizzy and served cold with orange slices.</p></div><span class="price">₦1,800</span></li>
+            <li><div class="slot frame" data-file="kunu.jpg"><img src="/images/kunu.jpeg" alt=""></div><div class="dish-info"><h3>Kunu</h3><p>Millet drink, lightly sweet and ginger-spiced.</p></div><span class="price">₦700</span></li>
+            <li><div class="slot frame" data-file="puff-puff.jpg"><img src="/images/puff puff.jpeg" alt=""></div><div class="dish-info"><h3>Puff-Puff (10 pieces)</h3><p>Warm, golden and dusted with a little sugar.</p></div><span class="price">₦1,000</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sunday special -->
+    <section class="section special" id="special">
+      <div class="wrap">
+        <div class="photo-lg"><div class="slot" data-file="special.jpg" role="img" aria-label="Pounded yam and egusi soup"><img src="/images/pondo.jpeg" alt=""></div><div class="tag">Hot<br>today</div>
+        </div>
+        <div>
+          <h2>The Sunday pot is pounded yam and egusi.</h2>
+          <p class="sub">Freshly pounded yam, thick egusi cooked in palm oil, and big pieces of goat meat. We make one big pot, so when it is finished, it is finished.</p>
+          <p class="price-big">₦5,500</p>
+          <ul class="chips">
+            <li>Egusi</li><li>Palm oil</li><li>Ugwu</li><li>Stockfish</li><li>Crayfish</li><li>Goat meat</li>
+          </ul>
+          <a href="#visit" class="btn">Reserve a plate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery" id="gallery">
+      <div class="wrap">
+        <h2>A look inside Teju's Kitchen</h2>
+        <div class="gallery-grid">
+          <div class="slot g1" data-file="gallery-1.jpg" role="img" aria-label="Inside the restaurant"><img src="/images/5211c416-2839-4bf5-bb51-a600a3f0e8c1.png" alt=""></div>
+          <div class="slot g2" data-file="gallery-2.jpg" role="img" aria-label="Food on the table"><img src="/images/5211c416-2839-4bf5-bb51-a600a3f0e8c1.png" alt=""></div>
+          <div class="slot g3" data-file="gallery-3.jpg" role="img" aria-label="In the kitchen"><img src="/images/5211c416-2839-4bf5-bb51-a600a3f0e8c1.png" alt=""></div>
+          <div class="slot g4" data-file="gallery-4.jpg" role="img" aria-label="Guests eating"><img src="/images/5211c416-2839-4bf5-bb51-a600a3f0e8c1.png" alt=""></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section" id="reviews">
+      <div class="wrap">
+        <h2>What our guests say</h2>
+        <div class="quotes">
+          <blockquote class="quote"><p>The jollof has that smoky bottom-pot taste. I came for lunch and ended up staying for dessert.</p><cite>Adebisi O.<small>Ijebu Ode</small></cite></blockquote>
+          <blockquote class="quote"><p>Their egusi is thick and the pounded yam is really soft. It reminds me of my grandmother's cooking.</p><cite>Chinedu N.<small>Ota Ogunfowora</small></cite></blockquote>
+          <blockquote class="quote"><p>We booked for twelve people after church and everybody got served hot food on time. Will return.</p><cite>Funke A.<small>Ijebu Ode</small></cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit -->
+    <section class="section visit" id="visit">
+      <div class="wrap">
+        <h2>Come eat with us</h2>
+        <div class="grid">
+          <div>
+            <h3>Opening hours</h3>
+            <ul class="hours">
+              <li><span>Monday to Friday</span><span>8:00am to 9:00pm</span></li>
+              <li><span>Saturday</span><span>9:00am to 10:00pm</span></li>
+              <li><span>Sunday</span><span>12:00pm to 8:00pm</span></li>
+            </ul>
+            <ul class="contact-list">
+              <li>Ota Ogunfowora, Ijebu Ode, Ogun State, Nigeria</li>
+              <li><a href="tel:+2347017558370">0701 755 8370</a></li>
+              <li><a href="https://wa.me/2347017558370?text=Hello%20Teju%27s%20Kitchen%2C%20I%20would%20like%20to%20order%20%2F%20book%20a%20table.">Chat with us on WhatsApp</a></li>
+              <li><a href="mailto:hello@tejuskitchen.ng">hello@tejuskitchen.ng</a></li>
+            </ul>
+          </div>
+
+          <form action="mailto:hello@tejuskitchen.ng" method="post" enctype="text/plain">
+            <h3>Book a table</h3>
+            <div class="row">
+              <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" required></div>
+              <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" required></div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="date">Date</label><input id="date" name="date" type="date" required></div>
+              <div class="field"><label for="guests">Guests</label>
+                <select id="guests" name="guests">
+                  <option>1 to 2 people</option><option>3 to 4 people</option><option>5 to 8 people</option><option>9 or more</option>
+                </select>
+              </div>
+            </div>
+            <div class="field"><label for="note">Anything we should know?</label><textarea id="note" name="note" placeholder="Pepper level, allergies, birthday..."></textarea></div>
+            <button type="submit" class="btn">Send my booking</button>
+          </form>
+        </div>
+
+        <div class="map">
+          <iframe title="Map of Teju's Kitchen at Ota Ogunfowora, Ijebu Ode" loading="lazy"
+            src="https://www.google.com/maps?q=Ota+Ogunfowora,+Ijebu+Ode,+Ogun+State,+Nigeria&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a href="#home" class="logo"><span class="logo-mark">T</span>Teju's Kitchen</a>
+      <p>Ota Ogunfowora, Ijebu Ode, Ogun State</p>
+      <p>&copy; 2026 Teju's Kitchen. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="#home" class="to-top" aria-label="Back to top">&uarr;</a>
+
+</body>
+</html>

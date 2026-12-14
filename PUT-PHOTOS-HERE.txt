@@ -1,0 +1,15 @@
+Save your photos in this folder using EXACTLY these names (.jpg).
+Until a photo is added, its space on the website shows an "Add photo" label with the file name.
+
+hero.jpg            big round photo on the home page (jollof with chicken looks best)
+special.jpg         Sunday pot (pounded yam and egusi)
+
+Rice:        jollof.jpg  fried-rice.jpg  ofada.jpg  rice-and-stew.jpg
+Soups:       egusi.jpg  amala.jpg  efo-riro.jpg  pepper-soup.jpg
+Street food: suya.jpg  moi-moi.jpg  akara.jpg  boli.jpg
+Drinks:      zobo.jpg  chapman.jpg  kunu.jpg  puff-puff.jpg
+
+Gallery:     gallery-1.jpg (large)  gallery-2.jpg  gallery-3.jpg  gallery-4.jpg (wide)
+
+Tips: menu photos are shown square, so take them from above with the food in the middle.
+If your photo is .png or .jpeg, rename the file to .jpg or change the name in index.html.
